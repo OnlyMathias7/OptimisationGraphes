@@ -1,0 +1,5 @@
+nbSommet = 4
+somme = 1 nbSucc = 2 Succ = 2 value = 4 Succ = 3 value = 6
+somme = 2 nbSucc = 1 Succ = 1 value = 3
+somme = 3 nbSucc = 1 Succ = 4 value = 2
+somme = 4 nbSucc = 2 Succ = 2 value = 5 Succ = 3 value = 3

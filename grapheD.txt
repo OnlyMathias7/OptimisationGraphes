@@ -1,0 +1,7 @@
+nbSommet = 6
+somme = 1 nbSucc = 3 Succ = 2 value = 10 Succ = 3 value = 3 Succ = 5 value = 6
+somme = 2 nbSucc = 1 Succ = 1 value = 0
+somme = 3 nbSucc = 2 Succ = 2 value = 4 Succ = 5 value = 2
+somme = 4 nbSucc = 2 Succ = 3 value = 1 Succ = 5 value = 3
+somme = 5 nbSucc = 2 Succ = 6 value = 1 Succ = 2 value = 0
+somme = 6 nbSucc = 2 Succ = 2 value = 1 Succ = 1 value = 2
